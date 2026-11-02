@@ -1,4 +1,0 @@
-# Repository docs & plain-text data — not application source.
-*.md linguist-documentation=true
-*.txt linguist-documentation=true
-LICENSE linguist-documentation=true
